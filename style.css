@@ -1,0 +1,38 @@
+body{
+    text-align: center;
+    background-color: rgb(117, 148, 206);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+}
+.Letters{
+    letter-spacing: 10px;
+    margin: 20px 0;
+}
+.keyboard{
+    margin-top: 20px;
+}
+.keyboard button{
+    color: white;
+    background-color: rgb(43, 233, 43);
+    border-radius: 6px;
+    border: 1px solid;
+    border-color: black;
+    cursor: pointer;
+    padding: 10px 15px;
+}
+.keyboard button:disabled{
+    background-color: gray;
+    cursor: not-allowed;
+}
+#restart{
+    color: white;
+    background-color: green;
+    padding: 10px 15px;
+    border-radius: 13px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+#restart:hover{
+    background-color: rgb(117, 219, 132);
+    padding: 7.5px 11px;
+}
